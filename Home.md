@@ -1,4 +1,5 @@
 Welcome to the FreeDSP-FreeDSP_SMD_AB wiki!
+![FreeDSP Classic SMD A/B](https://raw.githubusercontent.com/CyberPit/FreeDSP-FreeDSP_SMD_AB/master/Photo/3Dview_0v4.jpg)
 # Overview
 FreeDSP Classic SMD A/B is a simple 2-in 4-out ADAU1701 Audio DSP board. This board was intended to be used with Analog Devices SigmaStudio software and USBi programmer.
 
