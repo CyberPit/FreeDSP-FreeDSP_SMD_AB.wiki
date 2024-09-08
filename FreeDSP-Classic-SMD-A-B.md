@@ -34,7 +34,7 @@ This hardware design uses MP10(LRCK) for a negative power supply switching clock
 * [2wayLoCutStereoChanDivDelayVolume_48k.dspproj](https://cyberpithilo.web.fc2.com/audio/freedsp/2wayLoCutStereoChanDivDelayVolume_48k.dspproj)
 
 # Latest Hardware Version
-Version 0.41
+* [Version 0.42](https://github.com/CyberPit/FreeDSP-FreeDSP_SMD_AB/tree/master/KiCAD)
 
 
  
